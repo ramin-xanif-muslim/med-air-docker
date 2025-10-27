@@ -1,0 +1,5 @@
+
+export function useEffectOnDidMountApp() {
+    
+    return ''
+}
